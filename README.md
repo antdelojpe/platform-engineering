@@ -2,6 +2,10 @@
 
 > Parte dos meus estudos em plataformas, confiabilidade e IA. Veja o [índice completo](https://github.com/antdelojpe).
 
+## Posição na trilha
+
+**Trilha 4 de 6.** Pré-requisitos: [Software Engineering](https://github.com/antdelojpe/software-engineering), [DevOps](https://github.com/antdelojpe/devops) e [SRE](https://github.com/antdelojpe/site-reliability-engineer). Próxima: [AIOps](https://github.com/antdelojpe/aiops).
+
 ## Objetivo
 
 Construir plataformas internas que dão autonomia aos times sem perder governança.
